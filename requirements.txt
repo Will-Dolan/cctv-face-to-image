@@ -1,0 +1,7 @@
+opencv-python
+google
+pillow
+google-genai
+face_recognition
+'git+https://github.com/ageitgey/face_recognition_models'
+setuptools
